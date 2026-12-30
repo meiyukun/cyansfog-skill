@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Upgrade"
+  short_description: "Optimize skills for this machine"
+  default_prompt: "Use $skill-upgrade to optimize a named skill for this local environment."
+
+policy:
+  allow_implicit_invocation: false

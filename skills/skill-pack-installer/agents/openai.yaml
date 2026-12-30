@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skill Pack Installer"
+  short_description: "以单入口方式安装和更新专业技能合集，按需读取各项技能"
+
+policy:
+  allow_implicit_invocation: true

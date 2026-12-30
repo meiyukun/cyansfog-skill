@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local configuration and reports
+.env
+.env.*
+!.env.example
+.local/
+probe_local_environment*.json
+environment-probe*.json
+
+# Editors and desktop files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
