@@ -2,7 +2,7 @@
 
 [English](README_EN.md) · [更新日志](CHANGELOG.md) · [MIT 许可](LICENSE)
 
-两个可以独立安装的 Codex 技能，分别用于优化已有技能和管理多技能合集。
+两个可以独立安装的 Agent 技能，分别用于优化已有技能和管理多技能合集。
 
 | 技能 | 什么时候用 | 触发方式 |
 | --- | --- | --- |
@@ -11,18 +11,19 @@
 
 ## 安装
 
-下载或克隆仓库后，在仓库根目录打开 Codex，发送以下提示词。只需要其中一个技能时，保留对应目录即可。
+将下面任一提示词发给支持从 GitHub 安装技能的 Agent 即可。
+
+**安装全部技能**
 
 ```text
-请将 skills/skill-upgrade 和 skills/skill-pack-installer 分别安装到
-CODEX_HOME 下的 skills 目录。若未设置 CODEX_HOME，使用 ~/.codex。
-保留各自的 agents 配置和脚本。遇到同名技能先比较差异，未经确认不要覆盖。
+请从 https://github.com/meiyukun/cyansfog-skill 分别安装所有技能，覆盖已有技能前先征得我的同意。
 ```
 
-也可以手动复制所需的完整子目录。以 skill-upgrade 为例，安装后的路径应为
-`$CODEX_HOME/skills/skill-upgrade/SKILL.md`。
+**只安装一个技能**
 
-两个技能可以分别使用。只有在管理其他多技能合集时，才需要考虑单入口模式。
+```text
+请从 https://github.com/meiyukun/cyansfog-skill 只安装 skill-upgrade，覆盖已有版本前先征得我的同意。
+```
 
 ## 使用
 
@@ -31,9 +32,9 @@ CODEX_HOME 下的 skills 目录。若未设置 CODEX_HOME，使用 ~/.codex。
 ```
 
 ```text
-用 $skill-pack-installer 安装我提供的技能合集，只为 skills/ 下的技能创建一个入口。
+用 skill-pack-installer 将我提供的技能合集安装到当前项目的技能目录，只为合集内 skills/ 下的技能创建一个入口。
 ```
 
 ## 更新
 
-获取新版仓库后，让 Codex 比较仓库与已安装目录，只更新已安装的技能。若有本地定制，先查看差异再决定如何合并。
+让 Agent 比较 GitHub 仓库与本地版本，只更新已安装的技能。若有本地定制，先查看差异再决定如何合并。

@@ -1,15 +1,17 @@
 # skill-pack-installer
 
-将一组相关技能注册为一个入口。Codex 先读取调度文档或索引，再加载当前任务需要的技能。适合包含多个专业模块的工具合集。
+将一组相关技能注册为一个入口。Agent 先读取调度文档或索引，再加载当前任务需要的技能。适合包含多个专业模块的工具合集。
 
 ## 示例
 
 ```text
-用 $skill-pack-installer 安装我提供的 Git 仓库。只收录 skills/ 目录，
+用 skill-pack-installer 安装我提供的 Git 仓库。只收录 skills/ 目录，
 排除示例和测试。先检查已有技能，再创建单入口，最后报告版本和技能数。
 ```
 
-默认将上游仓库保存在 `$CODEX_HOME/skill-packages/<name>/`，入口放在 `$CODEX_HOME/skills/<name>/`。更新仅使用快进方式，保留本地修改。
+可在请求中指定安装目录，未指定时使用目标平台的默认用户级目录。更新仅使用快进方式，保留本地修改。
+
+以 Codex 为例，`$CODEX_HOME` 默认为 `~/.codex`。上游仓库可放在 `~/.codex/skill-packages/<name>/`，入口放在 `~/.codex/skills/<name>/`。
 
 ## 预览索引
 
@@ -25,4 +27,4 @@ python scripts/catalog.py /path/to/repo --scope skills
 
 如需写入索引，用 `--index` 指定上游仓库之外的入口文件路径，例如 `<入口目录>/references/index.md`。索引包含本机绝对路径，请勿提交到公共仓库。
 
-[执行说明](SKILL.md) · [触发配置](agents/openai.yaml)
+[执行说明](SKILL.md) · [Codex 触发配置](agents/openai.yaml)

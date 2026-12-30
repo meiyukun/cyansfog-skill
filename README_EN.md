@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
 
-Two independent Codex skills for adapting existing skills to your machine and managing collections.
+Two independent agent skills for adapting existing skills to your machine and managing collections.
 
 | Skill | When to use it | Invocation |
 | --- | --- | --- |
@@ -11,18 +11,19 @@ Two independent Codex skills for adapting existing skills to your machine and ma
 
 ## Install
 
-Clone or download this repository, open Codex at its root and send the prompt below. Remove either directory from the prompt to install just one skill.
+Send either prompt to an agent that supports installing skills from GitHub.
+
+**Install all skills**
 
 ```text
-Install skills/skill-upgrade and skills/skill-pack-installer independently
-under the skills directory in CODEX_HOME, defaulting to ~/.codex/skills.
-Keep each skill's agents configuration and scripts. Compare any existing
-copies and ask before overwriting them.
+Install each skill from https://github.com/meiyukun/cyansfog-skill separately. Ask before overwriting existing skills.
 ```
 
-For manual installation, copy each selected directory in full. For example, the installed file should be at `$CODEX_HOME/skills/skill-upgrade/SKILL.md`.
+**Install one skill**
 
-Each skill works independently. The single-entry approach is intended for other collections you manage with the installer.
+```text
+Install only skill-upgrade from https://github.com/meiyukun/cyansfog-skill. Ask before overwriting an existing copy.
+```
 
 ## Examples
 
@@ -31,9 +32,9 @@ Use $skill-upgrade to check whether my pdf-export skill can find the right Pytho
 ```
 
 ```text
-Use $skill-pack-installer to install the collection I provided with one entry point covering only its skills/ directory.
+Use skill-pack-installer to install the collection in this project's skills directory. Create one entry point for the skills under the collection's skills/ folder.
 ```
 
 ## Update
 
-Get the latest repository copy and ask Codex to compare it with your installed skills. Update only installed skills and review local customizations before merging.
+Ask your agent to compare your installed skills with the latest versions on GitHub. Update only installed skills and review local customizations before merging.
